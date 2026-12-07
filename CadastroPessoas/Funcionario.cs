@@ -6,19 +6,24 @@ using System.Threading.Tasks;
 
 namespace CadastroPessoas
 {
-    internal class Funcionario : Pessoa
+    public abstract class Funcionario : Pessoa
     {
         public decimal Salario;
 
         public decimal CalcularBonus()
-        { 
-        return Salario * 0.10m;
+        {
+            return Salario * 0.10m;
         }
         public void ExibirDadosFuncionario()
         {
             Console.WriteLine("Salário: " + Salario);
             Console.WriteLine("Bônus: " + CalcularBonus());
             Apresentar();
+        }
+        public Funcionario(string nome, int idade, decimal salario)
+            : base(nome, idade)
+        {
+            Salario = salario;
         }
     }
 }
