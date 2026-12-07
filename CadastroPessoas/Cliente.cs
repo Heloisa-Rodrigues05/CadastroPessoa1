@@ -15,5 +15,10 @@ namespace CadastroPessoas
             Console.WriteLine("Código do cliente: " + CodigoCliente);
             Apresentar();
         }
+        public Cliente(string nome, int idade, string CodigoCliente)
+            : base(nome, idade)
+        {
+            CodigoCliente = CodigoCliente;
+        }
     }
 }
