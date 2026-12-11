@@ -10,6 +10,15 @@ namespace CadastroPessoas
     {
         static void Main(string[] args)
         {
+
+            Cliente clienteSemCodigo = new Cliente("Bruno Lima", 31);
+
+            Cliente clienteComCodigo = new Cliente(
+                "Ana Souza",
+                28,
+                "CLI-001");
+
+
             Cliente cliente = new Cliente();
             cliente.SetNome("Ana Souza");
             cliente.Idade = 28;
@@ -55,6 +64,7 @@ namespace CadastroPessoas
 
 
             Console.ReadKey();
+
         }
     }
 }
