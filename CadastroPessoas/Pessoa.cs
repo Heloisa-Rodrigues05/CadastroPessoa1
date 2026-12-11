@@ -17,15 +17,23 @@ namespace CadastroPessoas
         public void SetNome(string novoNome)
         { nome = novoNome; }
 
-        public int GetIdade()
-        { return idade; }
-
-        public void SetIdade(int novaIdade)
-        { idade = novaIdade; }
+        public int Idade
+        { get
+            {
+                return idade;
+            }
+            set
+            {
+                if (value >=0)
+                {
+                    idade = value;
+                }
+            }
+        }
         public void Apresentar()
         {
             Console.WriteLine("Nome: " + GetNome());
-            Console.WriteLine("Idade: " + GetIdade());
+            Console.WriteLine("Idade: " + Idade);
 
         }
         public Pessoa()

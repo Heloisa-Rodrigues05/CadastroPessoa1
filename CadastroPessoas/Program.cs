@@ -12,17 +12,17 @@ namespace CadastroPessoas
         {
             Cliente cliente = new Cliente();
             cliente.SetNome("Ana Souza");
-            cliente.SetIdade(28);
+            cliente.Idade = 28;
             cliente.CodigoCliente = "CLI-001";
-            Console.WriteLine(cliente.CodigoCliente);
+            Console.WriteLine(cliente.Idade);
 
             Funcionario funcionario = new Funcionario();
                cliente.SetNome("Carlos Lima");
-              cliente.SetIdade(35);
+              cliente.Idade = 35;
 
             Gerente gerente = new Gerente();
                cliente.SetNome("Marina Alves");
-              cliente.SetIdade(42);
+              cliente.Idade = 42;
 
             Console.WriteLine("=== CLIENTE ===");
             cliente.ExibirDadosCliente();
