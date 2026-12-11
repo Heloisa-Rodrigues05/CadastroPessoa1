@@ -27,6 +27,15 @@ namespace CadastroPessoas
               cliente.Idade = 42;
 
 
+            Pessoa pessoaCliente = cliente;
+            Pessoa pessoaFuncionario = funcionario;
+            Pessoa pessoaGerente = gerente;
+
+            pessoaCliente.Apresentar();
+            pessoaFuncionario.Apresentar();
+            pessoaGerente.Apresentar();
+
+
             Console.WriteLine("=== CLIENTE ===");
             cliente.ExibirDadosCliente();
 

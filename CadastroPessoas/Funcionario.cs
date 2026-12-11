@@ -14,16 +14,33 @@ namespace CadastroPessoas
         {
             return Salario * 0.10m;
         }
+
+
         public void ExibirDadosFuncionario()
         {
             Console.WriteLine("Salário: " + Salario);
             Console.WriteLine("Bônus: " + CalcularBonus());
             Apresentar();
         }
+        public Funcionario()
+           : base()
+        {
+            Salario = 0;
+        }
+
+
         public Funcionario(string nome, int idade, decimal salario)
             : base(nome, idade)
         {
             Salario = salario;
+        }
+
+
+        public override void Apresentar()
+        {
+            Console.WriteLine("Funcionário: " + GetNome());
+            Console.WriteLine("Idade: " + Idade);
+            Console.WriteLine("Salário: " + Salario);
         }
     }
 }

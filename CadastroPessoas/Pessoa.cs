@@ -11,11 +11,14 @@ namespace CadastroPessoas
         private string nome;
         private int idade;
 
+
         public string GetNome()
         { return nome; }
 
+
         public void SetNome(string novoNome)
         { nome = novoNome; }
+
 
         public int Idade
         { get
@@ -30,12 +33,14 @@ namespace CadastroPessoas
                 }
             }
         }
+
         public virtual void Apresentar()
         {
             Console.WriteLine("Nome: " + GetNome());
             Console.WriteLine("Idade: " + Idade);
 
         }
+
 
         public virtual void Apresentar(bool mostrarTipo)
         {
@@ -48,11 +53,14 @@ namespace CadastroPessoas
 
         }
 
+
         public Pessoa()
         {
             nome = null;
             idade = 0;
         }
+
+
         public Pessoa(string nome, int idade)
         {
             nome = nome;
