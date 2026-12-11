@@ -16,24 +16,34 @@ namespace CadastroPessoas
             cliente.CodigoCliente = "CLI-001";
             Console.WriteLine(cliente.Idade);
 
+
             Funcionario funcionario = new Funcionario();
                cliente.SetNome("Carlos Lima");
               cliente.Idade = 35;
+
 
             Gerente gerente = new Gerente();
                cliente.SetNome("Marina Alves");
               cliente.Idade = 42;
 
+
             Console.WriteLine("=== CLIENTE ===");
             cliente.ExibirDadosCliente();
+
 
             Console.WriteLine();
             Console.WriteLine("=== FUNCIONÁRIO ===");
             funcionario.ExibirDadosFuncionario();
 
+
             Console.WriteLine();
             Console.WriteLine("=== GERENTE ===");
             gerente.ExibirDadosGerente();
+
+
+            cliente.Apresentar();
+            cliente.Apresentar(true);
+
 
             Console.ReadKey();
         }
