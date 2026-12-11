@@ -8,12 +8,17 @@ namespace CadastroPessoas
 {
    public  class Cliente : Pessoa
     {
-        public string CodigoCliente;
+        public string CodigoCliente { get; set; }
 
         public void ExibirDadosCliente()
         {
             Console.WriteLine("Código do cliente: " + CodigoCliente);
             Apresentar();
+        }
+        public Cliente()
+            : base()
+        {
+            CodigoCliente = null;
         }
         public Cliente(string nome, int idade, string CodigoCliente)
             : base(nome, idade)

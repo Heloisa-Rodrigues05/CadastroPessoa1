@@ -10,21 +10,19 @@ namespace CadastroPessoas
     {
         static void Main(string[] args)
         {
-            Cliente cliente = new Cliente(
-               "Ana Souza",
-              28,
-             "CLI-001");
+            Cliente cliente = new Cliente();
+            cliente.SetNome("Ana Souza");
+            cliente.SetIdade(28);
+            cliente.CodigoCliente = "CLI-001";
+            Console.WriteLine(cliente.CodigoCliente);
 
-            Funcionario funcionario = new Funcionario(
-               "Carlos Lima",
-              35,
-             4500.00m);
+            Funcionario funcionario = new Funcionario();
+               cliente.SetNome("Carlos Lima");
+              cliente.SetIdade(35);
 
-            Gerente gerente = new Gerente(
-               "Marina Alves",
-              42,
-             7000.00m,
-            "Tecnologia");
+            Gerente gerente = new Gerente();
+               cliente.SetNome("Marina Alves");
+              cliente.SetIdade(42);
 
             Console.WriteLine("=== CLIENTE ===");
             cliente.ExibirDadosCliente();

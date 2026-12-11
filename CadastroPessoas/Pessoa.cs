@@ -28,6 +28,11 @@ namespace CadastroPessoas
             Console.WriteLine("Idade: " + GetIdade());
 
         }
+        public Pessoa()
+        {
+            nome = null;
+            idade = 0;
+        }
         public Pessoa(string nome, int idade)
         {
             nome = nome;
