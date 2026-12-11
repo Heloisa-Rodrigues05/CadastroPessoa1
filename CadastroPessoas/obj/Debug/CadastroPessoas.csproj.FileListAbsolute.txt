@@ -1,0 +1,8 @@
+C:\Users\etec\source\repos\CadastroPessoa1\CadastroPessoas\bin\Debug\CadastroPessoas.exe.config
+C:\Users\etec\source\repos\CadastroPessoa1\CadastroPessoas\bin\Debug\CadastroPessoas.exe
+C:\Users\etec\source\repos\CadastroPessoa1\CadastroPessoas\bin\Debug\CadastroPessoas.pdb
+C:\Users\etec\source\repos\CadastroPessoa1\CadastroPessoas\obj\Debug\CadastroPessoas.csproj.AssemblyReference.cache
+C:\Users\etec\source\repos\CadastroPessoa1\CadastroPessoas\obj\Debug\CadastroPessoas.csproj.SuggestedBindingRedirects.cache
+C:\Users\etec\source\repos\CadastroPessoa1\CadastroPessoas\obj\Debug\CadastroPessoas.csproj.CoreCompileInputs.cache
+C:\Users\etec\source\repos\CadastroPessoa1\CadastroPessoas\obj\Debug\CadastroPessoas.exe
+C:\Users\etec\source\repos\CadastroPessoa1\CadastroPessoas\obj\Debug\CadastroPessoas.pdb
