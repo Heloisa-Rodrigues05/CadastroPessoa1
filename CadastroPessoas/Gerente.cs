@@ -8,8 +8,13 @@ namespace CadastroPessoas
 {
     public class Gerente : Funcionario
     {
-        public string Departameto;
+        private string departamento;
 
+        public Gerente()
+           : base()
+        {
+            departamento = null;
+        }
         public Gerente(
         string nome,
           int idade,
@@ -17,12 +22,12 @@ namespace CadastroPessoas
         string departamento )
             : base(nome, idade, salario)
         {
-            departamento = departamento;
+           this.departamento = departamento;
         }
 
         public void ExibirDadosGerente()
         {
-            Console.WriteLine("Departamento: " + Departameto);
+            Console.WriteLine("Departamento: " + departamento);
             ExibirDadosFuncionario();
         }
     }
